@@ -1,6 +1,7 @@
 //Modify this file to change what commands output to your statusbar, and recompile using the make command.
 static const Block blocks[] = {
 	/*Icon*/	/*Command*/		/*Update Interval*/	/*Update Signal*/	/*Center (optional)*/
+	{"", "reboot-needed bar", 0, 5},
 	{"", "claude-usage", 300, 8, 1},
 	{"", "dictation-status", 0, 7},
 	{"", "repo-status" , 60 * 60, 4},
